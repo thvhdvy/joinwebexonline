@@ -26,11 +26,15 @@ body {
 .header {
   text-align: center;
   margin-bottom: 32px;
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .header h1 {
+  font-family: "Pinyon Script", cursive;
   font-size: 5.5rem;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 1px;
   color: white;
   margin-bottom: 8px;
